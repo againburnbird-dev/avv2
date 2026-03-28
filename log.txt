@@ -1,0 +1,327 @@
+(base) PS C:\avitoo> python .\avito_scraper01.py  --headful --debug
+[00:56:34] INFO     ============================================================                 avito_scraper01.py:2838
+           INFO     Avito Business Scraper                                                       avito_scraper01.py:2839
+           INFO     ============================================================                 avito_scraper01.py:2840
+           INFO     URL поиска:                                                                  avito_scraper01.py:2841
+                    https://www.avito.ru/krasnodar/gotoviy_biznes?cd=1&f=ASgBAgICAUTw3w~C~fUC
+           INFO     Минимальная цена: 700,000 ₽                                                  avito_scraper01.py:2842
+           INFO     Файл результатов: results.csv                                                avito_scraper01.py:2843
+           INFO     Режим только обновления: False                                               avito_scraper01.py:2844
+           INFO     INNER API fallback по продавцу через HTML: False                             avito_scraper01.py:2845
+           INFO     ============================================================                 avito_scraper01.py:2852
+           INFO     Загружено 30 брокеров из файла и CONFIG                                       avito_scraper01.py:506
+           DEBUG    Using proactor: IocpProactor                                                  proactor_events.py:633
+[00:56:35] INFO     Запуск браузера...                                                           avito_scraper01.py:2866
+           INFO     Загружено 167 cookies из cookies.json                                        avito_scraper01.py:2780
+           INFO     Сбор карточек со страницы поиска...                                          avito_scraper01.py:2887
+           INFO     ENABLE_INNER_API=True: первичный сбор через                                  avito_scraper01.py:1772
+                    https://www.avito.ru/web/1/main/items
+[00:56:36] INFO     INNER API: загрузка страницы 1 с params={'forceLocation': 'false', 'limit':  avito_scraper01.py:1790
+                    50, 'offset': 0, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:38] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 1: сырых=57, URL=50, title=50, price=45, продавец=0,      avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=21 (всего после фильтрации:
+                    57/21)
+           INFO     INNER API: загрузка страницы 2 с params={'forceLocation': 'false', 'limit':  avito_scraper01.py:1790
+                    50, 'offset': 50, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:39] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 2: сырых=62, URL=50, title=50, price=47, продавец=0,      avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=18 (всего после фильтрации:
+                    119/39)
+           INFO     INNER API: загрузка страницы 3 с params={'forceLocation': 'false', 'limit':  avito_scraper01.py:1790
+                    50, 'offset': 100, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+           DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 3: сырых=62, URL=50, title=50, price=45, продавец=0,      avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=11 (всего после фильтрации:
+                    181/50)
+           INFO     INNER API: загрузка страницы 4 с params={'forceLocation': 'false', 'limit':  avito_scraper01.py:1790
+                    50, 'offset': 150, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:40] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 4: сырых=62, URL=50, title=50, price=44, продавец=0,      avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=13 (всего после фильтрации:
+                    243/63)
+           INFO     INNER API: загрузка страницы 5 с params={'forceLocation': 'false', 'limit':  avito_scraper01.py:1790
+                    50, 'offset': 200, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:41] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 5: сырых=62, URL=50, title=50, price=46, продавец=0,      avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=12 (всего после фильтрации:
+                    305/75)
+           INFO     INNER API: загрузка страницы 6 с params={'forceLocation': 'false', 'limit':  avito_scraper01.py:1790
+                    50, 'offset': 250, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:42] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 6: сырых=62, URL=50, title=50, price=43, продавец=0,      avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=8 (всего после фильтрации:
+                    367/83)
+           INFO     INNER API: загрузка страницы 7 с params={'forceLocation': 'false', 'limit':  avito_scraper01.py:1790
+                    50, 'offset': 300, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:43] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 7: сырых=62, URL=50, title=50, price=42, продавец=0,      avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=9 (всего после фильтрации:
+                    429/92)
+           INFO     INNER API: загрузка страницы 8 с params={'forceLocation': 'false', 'limit':  avito_scraper01.py:1790
+                    50, 'offset': 350, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:44] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 8: сырых=62, URL=50, title=50, price=44, продавец=0,      avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=5 (всего после фильтрации:
+                    491/97)
+           INFO     INNER API: загрузка страницы 9 с params={'forceLocation': 'false', 'limit':  avito_scraper01.py:1790
+                    50, 'offset': 400, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:45] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 9: сырых=62, URL=50, title=50, price=44, продавец=0,      avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=10 (всего после фильтрации:
+                    553/107)
+           INFO     INNER API: загрузка страницы 10 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 450, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:46] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 10: сырых=62, URL=50, title=50, price=49, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=9 (всего после фильтрации:
+                    615/116)
+           INFO     INNER API: загрузка страницы 11 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 500, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:47] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 11: сырых=62, URL=50, title=50, price=43, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=8 (всего после фильтрации:
+                    677/124)
+           INFO     INNER API: загрузка страницы 12 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 550, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:48] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 12: сырых=62, URL=50, title=50, price=47, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=11 (всего после фильтрации:
+                    739/135)
+           INFO     INNER API: загрузка страницы 13 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 600, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:49] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 13: сырых=62, URL=50, title=50, price=49, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=8 (всего после фильтрации:
+                    801/143)
+           INFO     INNER API: загрузка страницы 14 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 650, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:50] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 14: сырых=62, URL=50, title=50, price=49, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=14 (всего после фильтрации:
+                    863/157)
+           INFO     INNER API: загрузка страницы 15 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 700, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:51] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 15: сырых=62, URL=50, title=50, price=47, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=11 (всего после фильтрации:
+                    925/168)
+           INFO     INNER API: загрузка страницы 16 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 750, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:52] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 16: сырых=62, URL=50, title=50, price=47, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=10 (всего после фильтрации:
+                    987/178)
+           INFO     INNER API: загрузка страницы 17 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 800, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:53] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 17: сырых=62, URL=50, title=50, price=49, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=7 (всего после фильтрации:
+                    1049/185)
+           INFO     INNER API: загрузка страницы 18 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 850, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:54] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 18: сырых=62, URL=50, title=50, price=46, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=12 (всего после фильтрации:
+                    1111/197)
+           INFO     INNER API: загрузка страницы 19 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 900, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:55] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 19: сырых=62, URL=50, title=50, price=50, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=19 (всего после фильтрации:
+                    1173/216)
+           INFO     INNER API: загрузка страницы 20 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 950, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:57] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 20: сырых=62, URL=50, title=50, price=50, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=11 (всего после фильтрации:
+                    1235/227)
+           INFO     INNER API: загрузка страницы 21 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1000, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:58] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 21: сырых=62, URL=50, title=50, price=49, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=6 (всего после фильтрации:
+                    1297/233)
+           INFO     INNER API: загрузка страницы 22 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1050, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:56:59] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 22: сырых=56, URL=45, title=45, price=37, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=0 (всего после фильтрации:
+                    1353/233)
+           INFO     INNER API: загрузка страницы 23 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1100, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:00] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 23: сырых=54, URL=44, title=44, price=42, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=6 (всего после фильтрации:
+                    1407/239)
+           INFO     INNER API: загрузка страницы 24 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1150, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:01] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 24: сырых=51, URL=41, title=41, price=39, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=6 (всего после фильтрации:
+                    1458/245)
+           INFO     INNER API: загрузка страницы 25 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1200, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:02] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 25: сырых=52, URL=42, title=42, price=39, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=2 (всего после фильтрации:
+                    1510/247)
+           INFO     INNER API: загрузка страницы 26 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1250, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:03] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 26: сырых=53, URL=43, title=43, price=42, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=2 (всего после фильтрации:
+                    1563/249)
+           INFO     INNER API: загрузка страницы 27 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1300, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:04] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 27: сырых=54, URL=44, title=44, price=42, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=4 (всего после фильтрации:
+                    1617/253)
+           INFO     INNER API: загрузка страницы 28 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1350, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:05] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 28: сырых=52, URL=42, title=42, price=39, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=5 (всего после фильтрации:
+                    1669/258)
+           INFO     INNER API: загрузка страницы 29 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1400, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:06] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 29: сырых=59, URL=48, title=48, price=48, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=6 (всего после фильтрации:
+                    1728/264)
+           INFO     INNER API: загрузка страницы 30 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1450, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:07] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 30: сырых=51, URL=41, title=41, price=39, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=4 (всего после фильтрации:
+                    1779/268)
+           INFO     INNER API: загрузка страницы 31 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1500, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:08] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 31: сырых=54, URL=44, title=44, price=44, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=0 (всего после фильтрации:
+                    1833/268)
+           INFO     INNER API: загрузка страницы 32 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1550, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:09] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 32: сырых=54, URL=44, title=44, price=44, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=6 (всего после фильтрации:
+                    1887/274)
+           INFO     INNER API: загрузка страницы 33 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1600, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:10] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 33: сырых=53, URL=43, title=43, price=41, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=2 (всего после фильтрации:
+                    1940/276)
+           INFO     INNER API: загрузка страницы 34 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1650, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:11] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 34: сырых=53, URL=43, title=43, price=43, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=6 (всего после фильтрации:
+                    1993/282)
+           INFO     INNER API: загрузка страницы 35 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1700, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:12] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 35: сырых=53, URL=43, title=43, price=42, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=2 (всего после фильтрации:
+                    2046/284)
+           INFO     INNER API: загрузка страницы 36 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1750, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:13] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 36: сырых=52, URL=42, title=42, price=41, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=7 (всего после фильтрации:
+                    2098/291)
+           INFO     INNER API: загрузка страницы 37 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1800, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+           DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 37: сырых=53, URL=43, title=43, price=42, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=4 (всего после фильтрации:
+                    2151/295)
+           INFO     INNER API: загрузка страницы 38 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1850, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:14] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 38: сырых=59, URL=48, title=48, price=45, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=4 (всего после фильтрации:
+                    2210/299)
+           INFO     INNER API: загрузка страницы 39 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1900, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+           DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 39: сырых=57, URL=46, title=46, price=45, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=9 (всего после фильтрации:
+                    2267/308)
+           INFO     INNER API: загрузка страницы 40 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 1950, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:15] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 40: сырых=59, URL=48, title=48, price=44, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=4 (всего после фильтрации:
+                    2326/312)
+           INFO     INNER API: загрузка страницы 41 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 2000, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+           DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 41: сырых=49, URL=40, title=40, price=40, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=4 (всего после фильтрации:
+                    2375/316)
+           INFO     INNER API: загрузка страницы 42 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 2050, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:16] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 42: сырых=48, URL=39, title=39, price=36, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=5 (всего после фильтрации:
+                    2423/321)
+           INFO     INNER API: загрузка страницы 43 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 2100, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+           DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+[00:57:17] INFO     INNER API страница 43: сырых=47, URL=38, title=38, price=36, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=5 (всего после фильтрации:
+                    2470/326)
+           INFO     INNER API: загрузка страницы 44 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 2150, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+           DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 44: сырых=58, URL=47, title=47, price=47, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=5 (всего после фильтрации:
+                    2528/331)
+           INFO     INNER API: загрузка страницы 45 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 2200, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+           DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 45: сырых=53, URL=43, title=43, price=41, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=2 (всего после фильтрации:
+                    2581/333)
+           INFO     INNER API: загрузка страницы 46 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 2250, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:18] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 46: сырых=52, URL=42, title=42, price=39, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=5 (всего после фильтрации:
+                    2633/338)
+           INFO     INNER API: загрузка страницы 47 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 2300, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+           DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 47: сырых=52, URL=42, title=42, price=39, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=5 (всего после фильтрации:
+                    2685/343)
+           INFO     INNER API: загрузка страницы 48 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 2350, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:19] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 48: сырых=49, URL=40, title=40, price=38, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=3 (всего после фильтрации:
+                    2734/346)
+           INFO     INNER API: загрузка страницы 49 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 2400, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+[00:57:20] DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 49: сырых=54, URL=44, title=44, price=41, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=2 (всего после фильтрации:
+                    2788/348)
+           INFO     INNER API: загрузка страницы 50 с params={'forceLocation': 'false', 'limit': avito_scraper01.py:1790
+                    50, 'offset': 2450, 'cd': '1', 'f': 'ASgBAgICAUTw3w~C~fUC'}
+           DEBUG    seller map пустой (JSON не содержал sellerName)                              avito_scraper01.py:1722
+           INFO     INNER API страница 50: сырых=53, URL=43, title=43, price=41, продавец=0,     avito_scraper01.py:1951
+                    полная карточка=0, прошли первичный фильтр=5 (всего после фильтрации:
+                    2841/353)
+           INFO     Итог INNER API сбора: сырых карточек=2841, распознано URL=2302, не           avito_scraper01.py:1974
+                    распознано URL=539, распознано title=2302, распознано price=2171, распознано
+                    продавцов=0, не распознано продавцов=2302, полная карточка=0, прошли
+                    первичный фильтр=353, после фильтрации=353 (2841/353), продавцов
+                    дозаполнено=0, продавцов из JSON поиска=0, пропущено по цене=1949, пропущено
+                    брокеров=0, пропущено как дубли title+seller=0
+           INFO     Найдено 353 карточек с ценой > 700,000 ₽                                     avito_scraper01.py:2889
+           INFO     Финальный pre-filter перед обработкой: было=353, осталось=353, пропущено по  avito_scraper01.py:2039
+                    цене(<=700000)=0, пропущено по брокеру=0

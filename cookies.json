@@ -1,0 +1,2032 @@
+[
+  {
+    "name": "pcssspb",
+    "value": "1",
+    "domain": "yastatic.net",
+    "path": "/safeframe-bundles/0.83/1-1-0",
+    "expires": 1775216612,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pcs3",
+    "value": "1",
+    "domain": "yastatic.net",
+    "path": "/safeframe-bundles/0.83/1-1-0",
+    "expires": 1774784613,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "f",
+    "value": "http%3A%2F%2Fyandex.ru%2Fan%2Fmapuid%2Fsoltadspis%2FacaNRtoE4PI",
+    "domain": "kimberlite.io",
+    "path": "/rtb/sync",
+    "expires": 1774698243.244746,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "n",
+    "value": "2",
+    "domain": "kimberlite.io",
+    "path": "/rtb/sync",
+    "expires": 1774698243.273962,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "idntfy",
+    "value": "VUmdsWycAUUW7sz",
+    "domain": ".traffaret.com",
+    "path": "/core/",
+    "expires": 1809179989.178942,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "idntfy",
+    "value": "VUGgjy2Ifjmc8iX",
+    "domain": ".otclick-adv.ru",
+    "path": "/core/",
+    "expires": 1809252500.210294,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "as",
+    "value": "HlWsE2nHqJQwcONTacaNR7r-0Rlpxo1VPrK_QGnHqJI4Wsfhaceok4Tyfwhpx6iR14oEL2nHqJJPvYwXacaNR2RP0KFpx6iRoDZQf2nGjVX5atR4aceokQ",
+    "domain": "kimberlite.io",
+    "path": "/rtb",
+    "expires": 1775297299.959175,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "da",
+    "value": "8FSa9gAAAAHP7H6dAAAAAcbzdlUAAAABFnSP5gAAAAHBYDQOAAAAAcaHBLIAAAABKLqvcgAAAAFtcGaQAAAAAQ",
+    "domain": "kimberlite.io",
+    "path": "/rtb",
+    "expires": 1775303013.273844,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "idntfy",
+    "value": "VUmdsWycAUUW7sz",
+    "domain": ".traffaret.com",
+    "path": "/c/",
+    "expires": 1809179989.17882,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "idntfy",
+    "value": "VUGgjy2Ifjmc8iX",
+    "domain": ".otclick-adv.ru",
+    "path": "/c/",
+    "expires": 1809252500.210203,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "srv_id",
+    "value": "_twl92uDiITdSlSq.F3fssDMQ4x2R1w3dssqTTPmA8LBQwde3RNm34gfhmXuIaGOPskNp6wLA6UWWqhU=.dLOfPy-5Khc7gxUsnQdEfACcnVbmQy5mhv8Pj3b8-qA=.web",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1809177134.577838,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "u",
+    "value": "3blc1w0g.1g6ikgn.1e9iv48hwqb00",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1809177137.172697,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "gMltIuegZN2COuSe",
+    "value": "EOFGWsm50bhh17prLqaIgdir1V0kgrvN",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1774784610.274095,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "captcha_v4_user",
+    "value": "a6d689c10ca44a2da4811ba6568292fd",
+    "domain": "gcaptcha4.geetest.com",
+    "path": "/",
+    "expires": 1806155961.067565,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "selected_locale",
+    "value": "ru-RU",
+    "domain": "www.avito.ru",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.291137640.1774619972",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1782395972,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ma_cid",
+    "value": "1774619972140381665",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1806234207.978779,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ma_id",
+    "value": "9474478361774619971296",
+    "domain": ".mts.ru",
+    "path": "/",
+    "expires": 1809179972.129498,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dspid",
+    "value": "a7b5ef93-41d8-48d5-a3d6-981705816821",
+    "domain": ".mts.ru",
+    "path": "/",
+    "expires": 1805378372.314193,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "reset_cookie",
+    "value": "1",
+    "domain": ".mts.ru",
+    "path": "/",
+    "expires": 1805378372.314368,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.1987267508.1774619973",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1809258207.927581,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "tmr_lvid",
+    "value": "2395d9dfc81cc7b4f0da6deb814569f1",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1803469409,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "tmr_lvidTS",
+    "value": "1774619972992",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1803469409,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cid",
+    "value": "AlRenSU7yl-R-cuazeNtNqQ",
+    "domain": ".adriver.ru",
+    "path": "/",
+    "expires": 1809258208.773762,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ym_uid",
+    "value": "1774619974706153574",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1806155974,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ym_d",
+    "value": "1774619974",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1806155974,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ma_id",
+    "value": "9474478361774619971296",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1806155974.698794,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yabs-sid",
+    "value": "575406591774619973",
+    "domain": "mc.yandex.ru",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "i",
+    "value": "HXTnhhOf6NRuWa3NhPOjj0KcpMOD5oEAEiMySPqxafu6tU/Xc0OiPw90qejiel/coaG+LM3+5cGTQWibWWddQoKrWYI=",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1809179974.364581,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yandexuid",
+    "value": "6490599651774619973",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1809179974.365181,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yuidss",
+    "value": "6490599651774619973",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1809179974.36552,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ymex",
+    "value": "2089979973.yrts.1774619973#2089979973.yrtsi.1774619973",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1806155973,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sd",
+    "value": "1",
+    "domain": ".content.adriver.ru",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "userId",
+    "value": "mVt84MoQHSxm",
+    "domain": ".rutarget.ru",
+    "path": "/",
+    "expires": 1790250214.275203,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__upin",
+    "value": "W87gYYhGfwtj1Na1+OQjig",
+    "domain": ".aidata.io",
+    "path": "/",
+    "expires": 1809258214.257484,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__upints",
+    "value": "1774619974",
+    "domain": ".aidata.io",
+    "path": "/",
+    "expires": 1809258214.257528,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "viuserid",
+    "value": "NGQ27.Xs0UOXBop7rN31",
+    "domain": ".dmg.digitaltarget.ru",
+    "path": "/",
+    "expires": 1809179975.025823,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yashr",
+    "value": "6612028131774619974",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1806155975.027531,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://avito.ru",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "AFFICHE_W",
+    "value": "3qOrrkffD7be14",
+    "domain": ".weborama.fr",
+    "path": "/",
+    "expires": 1808575175.049886,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "gi",
+    "value": "1",
+    "domain": "x01.aidata.io",
+    "path": "/",
+    "expires": 1774879175.079665,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "vid",
+    "value": "d91d1482162c8d660245",
+    "domain": ".hybrid.ai",
+    "path": "/",
+    "expires": 1806155975.138087,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pi",
+    "value": "DLdzz3NbnjkjB0LJRPi2BO+EWX0yeM3sBUGfGgTPs4xuTgiIcNeHBNe6ra69lvAGPSXISJNzJN1F+vOR7XOWmoijYts=",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1809179975.240826,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://avito.ru",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "gi_u",
+    "value": "usmya6DlKtiG.AikABlGdL5fbDA",
+    "domain": ".adhigh.net",
+    "path": "/",
+    "expires": 1806155975.256446,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "aidata_sync",
+    "value": "L6Qo",
+    "domain": ".adhigh.net",
+    "path": "/",
+    "expires": 1806155975.311089,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "adriver_sync",
+    "value": "L6Qo",
+    "domain": ".adhigh.net",
+    "path": "/",
+    "expires": 1806155975.312496,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uxs_uid",
+    "value": "2fe76720-29e5-11f1-9dd1-899b6c53e5c4",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1809179975,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AFFICHE_W",
+    "value": "E3RXl@-CbaAT50",
+    "domain": ".weborama-tech.ru",
+    "path": "/",
+    "expires": 1808575175.321984,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uuid",
+    "value": "123adfd3-6f91-4e1e-78d0-d7df28eec175",
+    "domain": ".buzzoola.com",
+    "path": "/",
+    "expires": 1777290213.82747,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uid",
+    "value": "0jpI8JR7RGSzTjfZlxA-8QY_8YF9zHV579xB_XawNwNm4KVha4h6AZBHQBwcTQMFQ",
+    "domain": ".new-programmatic.com",
+    "path": "/",
+    "expires": 1806234213.364371,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "aid",
+    "value": "fwAACmnGjUa3ZQuJdGrdAuEIN03yXjsGY0U2zRmYmpE/xxBm",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1809179975.401158,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp14v4",
+    "value": "1774619974",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777211975.461226,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "BeeAID",
+    "value": "d9c55ce91b954b0cac95a19458b88a8d",
+    "domain": ".beeline.ru",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sspuid",
+    "value": "CkIEFGnGjUaMeQDeRUmZAks5BkDQf50tWSxeVX9ZpPhHHaGS",
+    "domain": ".ssp-rtb.sape.ru",
+    "path": "/",
+    "expires": 1809179975.66206,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "suuid3",
+    "value": "IiQyZjllNDU1ZS0yOWU1LTExZjEtODZlMC0wMDI1OTBjMDY0N2M*",
+    "domain": ".bumlam.com",
+    "path": "/",
+    "expires": 1809258214.087713,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "user_id",
+    "value": "c6a7c18b-ff93-4f8d-a021-36b42435142e",
+    "domain": ".upravel.com",
+    "path": "/",
+    "expires": 1809258214.232299,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "u",
+    "value": "acaNRtoE4PI~d3KdCpvi9Yq60Ty2WA_D_okJSpQ",
+    "domain": "kimberlite.io",
+    "path": "/",
+    "expires": 1782474213.244612,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "mpid",
+    "value": "NjljNjhkNDYyZDAzMzkzYw==",
+    "domain": ".otm-r.com",
+    "path": "/",
+    "expires": 1806234214.362256,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://avito.ru",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "ruid",
+    "value": "hBQAAEeNxmkBAJSKA+jTPwB=",
+    "domain": ".rambler.ru",
+    "path": "/",
+    "expires": 1809179976.101902,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "proto_uid",
+    "value": "hBQAAEeNxmkBAJSKA+jTPwB=",
+    "domain": ".rambler.ru",
+    "path": "/",
+    "expires": 1809179976.102199,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "afp_cookie",
+    "value": "gAAAAABpxo1HZH8AhK_rk9AT2ryE1pw20pg9ECZJ_AInmE7a4nPl9Vy3CjWmUNFZYVDbdd6GOxEK5l9jLvQH9ZNvH9GQR_NnDdc1zT5lsafa6aUQ7E4i2-_09ukZxfJq9CMeQNZy3_FtK7lnORmEmAXajc7BWzAU-EwonLtCty9d0cUDG9Vca75_eHzmnxdoYav03IYC-RGTaDyCF_p7qFCaFUugkIZAPg==$",
+    "domain": "ssp.afp.ai",
+    "path": "/",
+    "expires": 1777298376.103669,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "adrcid",
+    "value": "AlRenSU7yl-R-cuazeNtNqQ",
+    "domain": ".www.avito.ru",
+    "path": "/",
+    "expires": 1809258207.94685,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "adrcid",
+    "value": "AlRenSU7yl-R-cuazeNtNqQ",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1809258207.947036,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "domain_sid",
+    "value": "7wzPz4N358VoCpX_-fS_p%3A1774619979363",
+    "domain": "www.avito.ru",
+    "path": "/",
+    "expires": 1775224779.363473,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "acs_3",
+    "value": "%7B%22hash%22%3A%221aa3f9523ee6c2690cb34fc702d4143056487c0d%22%2C%22nst%22%3A1774706380219%2C%22sl%22%3A%7B%22224%22%3A1774619980219%2C%221228%22%3A1774619980219%7D%7D",
+    "domain": ".www.avito.ru",
+    "path": "/",
+    "expires": 1809179980.222729,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "acs_3",
+    "value": "%7B%22hash%22%3A%221aa3f9523ee6c2690cb34fc702d4143056487c0d%22%2C%22nst%22%3A1774706380219%2C%22sl%22%3A%7B%22224%22%3A1774619980219%2C%221228%22%3A1774619980219%7D%7D",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1809179980.222952,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cookie_consent_shown",
+    "value": "1",
+    "domain": "www.avito.ru",
+    "path": "/",
+    "expires": 1779803980,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bringadsutid",
+    "value": "pmX1k3oXQfOEq2z7kkBBZlPDxb7BuIGCFjLnC47nNY5tuO6DZe-_vFjM_ysnheoC",
+    "domain": ".bringads.ru",
+    "path": "/",
+    "expires": 1809179980.426527,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "luri",
+    "value": "krasnodar",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1774706380.655072,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "buyer_location_id",
+    "value": "633540",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1806234209.969967,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dmpuid",
+    "value": "NuC_juhUQ_ecLUCypoPmsg",
+    "domain": ".sbermarketing.ru",
+    "path": "/",
+    "expires": 1806155981.267616,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "SEARCH_HISTORY_IDS",
+    "value": "4",
+    "domain": "www.avito.ru",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "f",
+    "value": "5.a8e32a255d71bd415a88ee050277c2c647e1eada7172e06c47e1eada7172e06c47e1eada7172e06c47e1eada7172e06cb59320d6eb6303c1b59320d6eb6303c1b59320d6eb6303c147e1eada7172e06c8a38e2c5b3e08b898a38e2c5b3e08b890df103df0c26013a7b0d53c7afc06d0b2ebf3cb6fd35a0ac0df103df0c26013a8b1472fe2f9ba6b9e2bfa4611aac769efa4d7ea84258c63d59c9621b2c0fa58f915ac1de0d034112f12b79bbb67ac37d46b8ae4e81acb9fae2415097439d40477fde300814b1e85546b8ae4e81acb9fa34d62295fceb188dd99271d186dc1cd03de19da9ed218fe2d50b96489ab264edd50b96489ab264ed3de19da9ed218fe246b8ae4e81acb9fa38e6a683f47425a8352c31daf983fa077a7b6c33f74d335c94a0cff843f9e5d7e8bf9d63ef53c0f202c730c0109b9fbb415c5f6c7b9bd1218c904441c6f802d9c5584122abfc8bae40a4ee33f141ccbc16252112a35623dfe2415097439d404746b8ae4e81acb9fa786047a80c779d5146b8ae4e81acb9fa008102f7b2dbfeaafed88e598638463b2da10fb74cac1eabd1d953d27484fd81312f8fecc8ca5e543486a07687daa291",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1774706383,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__ai_fp_uuid",
+    "value": "f279a6283fcc2e2d%3A1",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1806155983,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ft",
+    "value": "\"CHnQFhckGXpSo3Y7DxmdvhIKY6pkaE+XMSfDzgcRfvu3wt7x4dxlTx8CjHPyz73I2U1dkbFWMhEG8voJ3kkhiUbDBes50Jr6SF5eFqrp9wOVVLDbOp1YujG6PkoqgyG4ufoqOARlijhKJByLeqL3wg==\"",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1774706383,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ma_id_api",
+    "value": "\"CwUxcIzU8ZUoFIVQMpqGdO1xWIS6C37GSkGWrBHqk9ryO75C1bSraNtEGTDeSA76M0d3JG0ee5r5SDopI2L4qYInpClWcHDO7k0Tg3xgco7Yc2QCvGu2aQ8fr3xGBLe1JefrPJabd9z3Kg/g3KpgcJ27sV0fWIGlyo2vi/ozMrAQoXpqmnJ7XBW4uZhzuwLUY3QnUe8s0qgHoDUQtQkFTBoyQ+kBwqyeOdmF0PuwfWWKvMoUJh9a4P6OXpv3EbfOe9PKfz7jYgsfrbsfRHZjUvPszbF3YA5iYG14wym0gSGplWFlWq2/At82DnwkTiVlCezNCBX4MJ6Qb8SOiPCgZg==\"",
+    "domain": ".mts.ru",
+    "path": "/",
+    "expires": 1809179984.064385,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ma_id_api",
+    "value": "CwUxcIzU8ZUoFIVQMpqGdO1xWIS6C37GSkGWrBHqk9ryO75C1bSraNtEGTDeSA76M0d3JG0ee5r5SDopI2L4qYInpClWcHDO7k0Tg3xgco7Yc2QCvGu2aQ8fr3xGBLe1JefrPJabd9z3Kg/g3KpgcJ27sV0fWIGlyo2vi/ozMrAQoXpqmnJ7XBW4uZhzuwLUY3QnUe8s0qgHoDUQtQkFTBoyQ+kBwqyeOdmF0PuwfWWKvMoUJh9a4P6OXpv3EbfOe9PKfz7jYgsfrbsfRHZjUvPszbF3YA5iYG14wym0gSGplWFlWq2/At82DnwkTiVlCezNCBX4MJ6Qb8SOiPCgZg==",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1806155984.10049,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__upin",
+    "value": "/k6vSWpHCPVIyguDogKmNw",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1809179984.200438,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_buzz_aidata",
+    "value": "JTdCJTIydWZwJTIyJTNBJTIyJTJGazZ2U1dwSENQVkl5Z3VEb2dLbU53JTIyJTJDJTIyYnJvd3NlclZlcnNpb24lMjIlM0ElMjIxMzEuMCUyMiUyQyUyMnRzQ3JlYXRlZCUyMiUzQTE3NzQ2MTk5ODQyMDElN0Q=",
+    "domain": ".www.avito.ru",
+    "path": "/",
+    "expires": 1775224787,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_buzz_mtsa",
+    "value": "JTdCJTIydWZwJTIyJTNBJTIyNDM3ZWNmNzM3YzMwNjUwODg1MjkxMjYwMmZkYmY2ZWMlMjIlMkMlMjJicm93c2VyVmVyc2lvbiUyMiUzQSUyMjEzMS4wJTIyJTJDJTIydHNDcmVhdGVkJTIyJTNBMTc3NDYxOTk4NDEyNSU3RA==",
+    "domain": ".www.avito.ru",
+    "path": "/",
+    "expires": 1775224787,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "livin",
+    "value": "1",
+    "domain": "x01.aidata.io",
+    "path": "/",
+    "expires": 1774879187.354872,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "chk",
+    "value": "1",
+    "domain": "sync.opendsp.ru",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pid",
+    "value": "MjRiODkwZDBmNDIwMWQwMw",
+    "domain": ".opendsp.ru",
+    "path": "/",
+    "expires": 1809252499.192945,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ym_user_cookie",
+    "value": "ym_user_3bb8a97c-b17a-4600-93f8-e8e6b3c47d9f",
+    "domain": ".ymmobi.com",
+    "path": "/",
+    "expires": 1805723987.589177,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "chk",
+    "value": "1",
+    "domain": "sync.gonet-ads.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uid",
+    "value": "889ac6ee-17b4-416d-a8e5-fb427819a337.69c68d53.93ef7243a6ee2591",
+    "domain": ".ohmy.bid",
+    "path": "/",
+    "expires": 1777211988.275327,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uuid",
+    "value": "1d9534ae-b11d-47a3-add7-e79b239d4f4c",
+    "domain": ".alfasense.com",
+    "path": "/",
+    "expires": 1805378388.345176,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "OAU",
+    "value": "OPU3d8ebfac2fc549d7ab50e57ab60d3544",
+    "domain": ".opera.com",
+    "path": "/",
+    "expires": 1806234214.415027,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pid",
+    "value": "NzMyNmU4Zjg5NTdjNzY1",
+    "domain": ".programmatica.com",
+    "path": "/",
+    "expires": 1809252499.676685,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "nid",
+    "value": "X9Xx1GnGjVMB/1kA8T/aAg==",
+    "domain": ".giraff.io",
+    "path": "/",
+    "expires": 1806155988.817925,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "adspectorutid",
+    "value": "kHSU24s-ZDQR1RfefuGaYgMMHJyBpRIBEp7aF66II42DtA9zplD7ofBMye11k2J6",
+    "domain": ".adspector.io",
+    "path": "/",
+    "expires": 1809179989.131054,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ctrl.uid",
+    "value": "c6db8d50-fbf9-496b-813e-7457d521c5f9",
+    "domain": "x.ctrltech.ai",
+    "path": "/",
+    "expires": 1777211990.534038,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uid",
+    "value": "0jpI8JR7RGSzTjfZlxA-8QY_8YF9zHV579xB_XawNwNm4KVha4h6AZBHQBwcTQMFQ",
+    "domain": ".targetrtb.com",
+    "path": "/",
+    "expires": 1806234213.687626,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "smi_uid",
+    "value": "oZ00bVuFV",
+    "domain": ".pxltag.com",
+    "path": "/",
+    "expires": 1806234213.790795,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sm_uid",
+    "value": "sm_Ob3E0IIFQD0M",
+    "domain": ".ck.silvermob.com",
+    "path": "/",
+    "expires": 1806155989.787897,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "chk",
+    "value": "1",
+    "domain": "sync.dvgroup.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pid",
+    "value": "cup54bn3nc4j2---1",
+    "domain": ".dvgroup.com",
+    "path": "/",
+    "expires": 1809252498.922694,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp126v3",
+    "value": "1774619989",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777211989.945962,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp107v2",
+    "value": "1774619989",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777211990.048582,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "utid",
+    "value": "PPX8U9XiIfqvdVbJRl3DVvkkIEpBv3EyvS7BHGQvzW_6oM5xnY7XJehHQhsLHX8v",
+    "domain": ".utraff.com",
+    "path": "/",
+    "expires": 1809179990.0969,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dmpuid",
+    "value": "AZ0vmBV5ehSmS92fjGZLbQ",
+    "domain": ".gpmdata.ru",
+    "path": "/",
+    "expires": 1809179990.192824,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uid",
+    "value": "XV9maWnGjVVcP/iMHTA9Ag==",
+    "domain": ".gnezdo.ru",
+    "path": "/",
+    "expires": 1809179990.305402,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "chk",
+    "value": "1",
+    "domain": "sync.adsp.io",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pid",
+    "value": "NThlODEzOGU3YjJkZjRkOQ",
+    "domain": ".adsp.io",
+    "path": "/",
+    "expires": 1809252498.120696,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "chk",
+    "value": "1",
+    "domain": "sync.digitalcaramel.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pid",
+    "value": "MjE3OTkzNjk2ZmZjNDg4",
+    "domain": ".digitalcaramel.com",
+    "path": "/",
+    "expires": 1809252498.437404,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uid",
+    "value": "82e810751fd6214a768d4",
+    "domain": ".bidster.net",
+    "path": "/",
+    "expires": 1809252499.410621,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "adlook_ssp",
+    "value": "v480azLatjGBXqbaeJUD5IIuyxnrs8YcwHyBLgEoDUe9PFmTWvnDMegjFKp8keK6",
+    "domain": ".adlook.tech",
+    "path": "/",
+    "expires": 1809179990.575222,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "am-uid",
+    "value": "00a59d2d75ff4eff8fd3c2b3639e5263",
+    "domain": ".admixer.net",
+    "path": "/",
+    "expires": 1782472335.458791,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cookie",
+    "value": "bbc1db31bca69d9f",
+    "domain": ".onaudience.com",
+    "path": "/",
+    "expires": 1806232327.426994,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uid",
+    "value": "87fe0fe1-bf0a-469d-8e81-a11a13f87164.69c68d56.aa3d0b15d15876de",
+    "domain": ".kombinat.digital",
+    "path": "/",
+    "expires": 1777211991.142788,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "amcuid",
+    "value": "8372775121774619995",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1806155995.93801,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ga_ZJDLBTV49B",
+    "value": "GS2.1.s1774620005$o1$g0$t1774620005$j60$l0$h0",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1809180005.252452,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__zzatw-avito",
+    "value": "MDA0dBA=Fz2+aQ==",
+    "domain": ".www.avito.ru",
+    "path": "/",
+    "expires": 1806156069,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__zzatw-avito",
+    "value": "MDA0dBA=Fz2+aQ==",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1806156069,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "gcfids",
+    "value": "-dvZKwVk0DdPAyrqbcLzY+HM0d3QjPy8gpaQ9xGbl5PDBF+RN20rkXuNHlq1oPWkPLrcouGc1WldYMY1Uz2nDkPNg2DQImU9r20bOV-zvM1et708ya11kwXgbrAaIfxsKQaF-D4O6Qa9kF6SGKL4TBzRrCN0JVmgyBRmcdy4pwMdFnKMbaFMMMrC",
+    "domain": ".id.facct.ru",
+    "path": "/",
+    "expires": 1806156006.313206,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cfidsw-avito",
+    "value": "9hHklXrFUx/ODUZHLeEPJDOu01r4nd48ErlnK2tpyazYXILHViFV387KHiSLj4Us1DLLNom1zHBgBtPyeLsHqOKcSqR7cFAD+CzIYhotqt8Edj899otMQUpwiQUKmq7fhnZOEk6ILQndBofZLl7eqJkdw49q+E3DZrQl",
+    "domain": ".www.avito.ru",
+    "path": "/",
+    "expires": 1806156069,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cfidsw-avito",
+    "value": "9hHklXrFUx/ODUZHLeEPJDOu01r4nd48ErlnK2tpyazYXILHViFV387KHiSLj4Us1DLLNom1zHBgBtPyeLsHqOKcSqR7cFAD+CzIYhotqt8Edj899otMQUpwiQUKmq7fhnZOEk6ILQndBofZLl7eqJkdw49q+E3DZrQl",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1806156069,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cfidsw-avito",
+    "value": "jXZX7rVPk0G3OWncRWFZhZICZ0OZDeMMadS/aq+Qc6DwV/f46kL8se+5kf6RNrWeHVV+NWSkXbNu9NtGkQ9ZOCZF/0d2hh6N85CAO9ogORXkRZki5qw1GHToex8DetJClbzhd+70KNygtHGMhScQVFnHJ88kQdRDV8dw",
+    "domain": "www.avito.ru",
+    "path": "/",
+    "expires": 1806156070.560085,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "v",
+    "value": "1774692478",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1774700016.050871,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "receive-cookie-deprecation",
+    "value": "1",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1806234214,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://avito.ru",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "_ym_isad",
+    "value": "2",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1774764494,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ym_visorc",
+    "value": "b",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1774700010,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yandex_monthly_cookie",
+    "value": "true",
+    "domain": "www.avito.ru",
+    "path": "/",
+    "expires": 1777284495,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ma_last_sync",
+    "value": "1774692496734",
+    "domain": ".mts.ru",
+    "path": "/",
+    "expires": 1809252496.669255,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "adrdel",
+    "value": "1774692496776",
+    "domain": ".www.avito.ru",
+    "path": "/",
+    "expires": 1809252496.776477,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "adrdel",
+    "value": "1774692496776",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1809252496.776671,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dc",
+    "value": "mow1",
+    "domain": ".betweendigital.com",
+    "path": "/",
+    "expires": 1806234214.340076,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ss",
+    "value": "1",
+    "domain": ".betweendigital.com",
+    "path": "/",
+    "expires": 1806228496.849339,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid",
+    "value": "4d673300-bcd1-5157-ada5-1d1ec462b58e",
+    "domain": ".betweendigital.com",
+    "path": "/",
+    "expires": 1806234214.340174,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "chk",
+    "value": "1",
+    "domain": "sync.dsp.solta.io",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "USER_ID",
+    "value": "2eacaaae-5b92-4741-ad4f-efce20475ca6",
+    "domain": "pixel.dsp.onetarget.ru",
+    "path": "/",
+    "expires": 1809258213.467246,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pid",
+    "value": "MzAxM2M5ZDZkM2JhMjgzMw",
+    "domain": ".dsp.solta.io",
+    "path": "/",
+    "expires": 1809252499.812182,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid",
+    "value": "d3a41145-e1a0-414c-91cb-863d347a5230",
+    "domain": ".bidswitch.net",
+    "path": "/",
+    "expires": 1806228497.37975,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "c",
+    "value": "1774692497",
+    "domain": ".bidswitch.net",
+    "path": "/",
+    "expires": 1806228497.276422,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid_lu",
+    "value": "1774692497",
+    "domain": ".bidswitch.net",
+    "path": "/",
+    "expires": 1806228497.379846,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid",
+    "value": "42552435-3bd5-425f-8111-444d346043f8",
+    "domain": "pool.liftdsp.com",
+    "path": "/",
+    "expires": 1806228497.812684,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "c",
+    "value": "1774692497",
+    "domain": "pool.liftdsp.com",
+    "path": "/",
+    "expires": 1806228497.718044,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid_lu",
+    "value": "1774692497",
+    "domain": "pool.liftdsp.com",
+    "path": "/",
+    "expires": 1806228497.812792,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "buzzoola_sync",
+    "value": "L6Qc",
+    "domain": ".adhigh.net",
+    "path": "/",
+    "expires": 1806228497.727882,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "solta_sync",
+    "value": "L6Qc",
+    "domain": ".adhigh.net",
+    "path": "/",
+    "expires": 1806228498.080946,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bug",
+    "value": "1",
+    "domain": ".betweendigital.com",
+    "path": "/",
+    "expires": 1806234214.340277,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "as-user",
+    "value": "ba814ad8-30fe-4098-803d-4c6b8a0f0a8c",
+    "domain": "sync.adspend.space",
+    "path": "/",
+    "expires": 1777284500.565195,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "utid",
+    "value": "weiGDwKRsgKM34gl2WXC979Ln9r_HwO2dmJvBial5FcN4jbUVsigrl03sZoeoNGJ",
+    "domain": ".ussp.io",
+    "path": "/",
+    "expires": 1809252498.093615,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "rai",
+    "value": "062afd1c6f2ee40c189e2f2a40450877",
+    "domain": "prodmp.ru",
+    "path": "/",
+    "expires": 1779876498.341743,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp217v2",
+    "value": "1774692498",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777284498.629045,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp394v1",
+    "value": "1774692498",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777284498.753319,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bvuid",
+    "value": "dkkx6q1kbd",
+    "domain": ".bidvol.com",
+    "path": "/",
+    "expires": 1809252499.410073,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uid",
+    "value": "5e27e032-b767-4ba1-b1a7-bb7a854c4685.69c7a892.2bde5dbccdb1a32c",
+    "domain": ".linkssp.ru",
+    "path": "/",
+    "expires": 1777284498.923283,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp368v1",
+    "value": "1774692499",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777284498.976495,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "JWT-Cookie",
+    "value": "eyJhbGciOiJIUzUxMiJ9.eyJkYXQiOiIxMTFlY2VhMC0xMGYyLTRhNzUtODYyYi0yMzAyNWM2OTk5YTgiLCJleHAiOjQuOTI4MjM4MzI0NzU5Njg4OTA1ZTl9.N07gc2x8JIBlGqZrhaOTBth5CENF4HeaQePkEzHTM759xaFme00uZ6ZNEu9tCYD4bR6zZWnax9ZU1GLQPs0N7g",
+    "domain": "bls-report.getshop.tv",
+    "path": "/",
+    "expires": 1809252499.239718,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "XSRF-TOKEN",
+    "value": "/GfzJk3sLlwA7jNB++wvkKlsPTl4N8jaABchaPtpSRQ=",
+    "domain": "bls-report.getshop.tv",
+    "path": "/",
+    "expires": 1809252499.239884,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "adudid",
+    "value": "FU8c1OxsTkl2DotFx6zYdwTb1EsyyrzvKrELoB4Oz1F9J1T2KbANkcJMdctGUFqRo11HWXbiIijfgvsYDRdjFA",
+    "domain": ".lotus-dsp.ru",
+    "path": "/",
+    "expires": 1809252499.240481,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp104v3",
+    "value": "1774692499",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1775902099.399652,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp261v1",
+    "value": "1774692499",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777284499.608098,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp260v2",
+    "value": "1774692499",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777284499.760488,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guid",
+    "value": "341F760D69C7A893X1774692499",
+    "domain": ".tns-counter.ru",
+    "path": "/",
+    "expires": 1806232325.493461,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp68v4",
+    "value": "1774692499",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777284499.864453,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "scm",
+    "value": "92.637.45.637.87.637",
+    "domain": ".ohmy.bid",
+    "path": "/",
+    "expires": 1777284499.905676,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp361v1",
+    "value": "1774692500",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777284500.02267,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp313v1",
+    "value": "1774692500",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777284500.262077,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cSyncDp186v2",
+    "value": "1774692500",
+    "domain": ".acint.net",
+    "path": "/",
+    "expires": 1777284500.64579,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yabs-dsp",
+    "value": "mts_banner.cDdYdmswSFlTTldqMXBnWEJZRm9JUQ==",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_TADUID",
+    "value": "17669936773404039828",
+    "domain": ".targetads.io",
+    "path": "/",
+    "expires": 1806234214.05432,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "scm",
+    "value": "146.616.147.638.143.637",
+    "domain": ".kombinat.digital",
+    "path": "/",
+    "expires": 1777288320.354056,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sn",
+    "value": "{\"o\":{\"4\":0,\"5\":0,\"6\":0,\"7\":0,\"10\":0,\"11\":21,\"16\":0,\"17\":0,\"19\":22,\"20\":0,\"33\":0,\"36\":0,\"46\":0,\"65\":0,\"68\":0,\"91\":21,\"144\":0,\"148\":0,\"149\":0,\"150\":0,\"153\":0,\"155\":0,\"156\":0,\"157\":0,\"161\":0,\"164\":0,\"165\":0,\"166\":0,\"167\":0,\"169\":21,\"171\":21,\"173\":21,\"174\":21,\"175\":21,\"176\":21,\"179\":21,\"180\":21,\"181\":21,\"182\":21,\"209\":0,\"210\":21,\"219\":0,\"224\":0,\"680\":0,\"1024\":0,\"1228\":0,\"1287\":21,\"1560\":21},\"b\":492949}",
+    "domain": ".content.adriver.ru",
+    "path": "/",
+    "expires": 1809256323.104325,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "mkmgsgp",
+    "value": "TCLWG3",
+    "domain": ".hybrid.ai",
+    "path": "/",
+    "expires": 1774700105.140168,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "mkmgrgp",
+    "value": "TCLWG3",
+    "domain": ".hybrid.ai",
+    "path": "/",
+    "expires": 1774700105.140308,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_TADUID",
+    "value": "17669936773404039828",
+    "domain": "eye.targetads.io",
+    "path": "/",
+    "expires": 1806234213.249633,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cssid",
+    "value": "ca48efc1-d7bc-4da3-89cc-2227f1edb828",
+    "domain": ".www.avito.ru",
+    "path": "/",
+    "expires": 1774698763,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cssid_exp",
+    "value": "1774698763447",
+    "domain": ".www.avito.ru",
+    "path": "/",
+    "expires": 1774698763,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_avisc",
+    "value": "dgiPAAk3tDMZNdnrdvYYbCKc4S64+5UUG102nYaG7j8=",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1774698267.293072,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_M29JC28873",
+    "value": "GS2.1.s1774692496$o2$g1$t1774698207$j60$l0$h0",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1809258207.926078,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "rs",
+    "value": "1",
+    "domain": ".content.adriver.ru",
+    "path": "/",
+    "expires": 1774698224,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "snR",
+    "value": "1",
+    "domain": ".content.adriver.ru",
+    "path": "/",
+    "expires": 1774698245,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sx",
+    "value": "H4sIAAAAAAAC%2F1zS21JTSxDG8XdZ11x0z%2FT0gTsOMRA5uA1R4G6OwQCaXYlRY%2BXddy13JcXyBX418%2B%2FvdwfWfIkqtdZWCkVJJEFdjlAUPMXu%2BHe36Y67yf3dbDOenC9fI51NH1%2B6o652xyhCguJIdkcd%2BsgUc3WOmqfsCllEKabaohrkPXU1bfOL2wQPVyEAfYpvKYJAPaWNOFFVCzWQIylMiMG8IBMy7Kkf%2FyxsuVo3vcGFbVffh5T53VFHKsStOSUvAQwUrNaMDUIJqD7tqeXzzTrLJU74%2BmbxMD8fUq7%2FYOCU2ITYkUlRCmQlVY5NyVsEv6c2H06fXtYX83v7MZtM6%2BWQItgddYwtQfE%2BV2glZGolONcnz06z5LCn3p9M5%2F4WJ9V%2F%2Frq6qdcDCt0fymuAKBT6PC01yxi9hYRE5KAcspfPz6vLxenF3aVCKmM%2FfBWGP1QVzcWZayFH8l4ZM8WQE%2FpA5vYUjk7md9uw%2FVLGo6tvzw9vKW%2BqPcXMuQg3YwtMbFVS9VYkQM5SbE%2BNw8f56MPzNOhsJFe%2F3rZSYuizs2IQ71hCRG%2BIQoSaahZR31Kth4le84y%2F%2FLxdszxNx5PNsNX%2FVKOIKbMvkUwhizTG4EKilLT5Q3bb%2FHxqs8dyi782S93eDSnfT1TESYWKDFnA5ZIBtSpEcP1ms%2Byp7Xr2cLF4GX3M96wsf41B%2BwtKLY09ma8ZWHIsRAJVam6%2BtuoOu5KVPZ4tZlzLaHR%2Fau%2BHFPPuqIs1WiBFC8bZQ2qtRsMQkVvk6A6tttubk%2B8V4dvr4uzp%2FHU5%2FCD1F2wQGbKCcBbGZki5UAKxgtVJLnvq35fJ4%2Fh0806%2BXnxav3MwfBW43e6%2FAAAA%2F%2F%2FV2wN1ZgQAAA%3D%3D",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1775303009.970145,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ma_ss_64a8dba6-67f3-4fe4-8625-257c4adae014",
+    "value": "1774692496365446350.2.1774698210.9.1774692496",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1774778896,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "PVID",
+    "value": "3xden12A22Yd00003P2pjS2d:::0-0-0-ee0e604-0-ee217a3:CAASELqtgq39NqUq5TNKXBM9Va4aYCJyM4YONDb9SFi5Bfp9xVXMTJPkwu92QBo4X8eWVgPvZ9HHbFymKvzEz308Pjmyr7Mo-4QyM4TJ0hv-x2M9tFJTbAfwiDn97HIvoWmj_Xxk--QzKQdOcgQv3simUUvboA",
+    "domain": "top-fwz1.mail.ru",
+    "path": "/",
+    "expires": 1806320611.260963,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://avito.ru",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "VID",
+    "value": "3xden12A22Yd00003P2pjS2d:::0-0-0-ee0e604-0-ee217a3:CAASELqtgq39NqUq5TNKXBM9Va4aYCJyM4YONDb9SFi5Bfp9xVXMTJPkwu92QBo4X8eWVgPvZ9HHbFymKvzEz308Pjmyr7Mo-4QyM4TJ0hv-x2M9tFJTbAfwiDn97HIvoWmj_Xxk--QzKQdOcgQv3simUUvboA",
+    "domain": ".mail.ru",
+    "path": "/",
+    "expires": 1806320611.261106,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cookiesyncs",
+    "value": "000000000000000000000000884270f2b4561277b0c4f5eca1fb30e5019de5d02c9a78e920a61051ae24be7412d611afe0b462b3ce399ad622ed15b3324a587b5b095a0544da468e3ff8fc1be50d29ed495250d98bce456d98adbf1dd61769f5f495b7294b0281bb59aca8bae7d4ef29bda990497da051d67ec67e036450dd19f470ddd9537f464bcb2d6ed8961bf62d4a90f520378d9b2e5efb04bb2ed447739b77e3bca0b64d11e2bd270e41977fb93a74b84513a07c0ea146f4d50e9111d8003217ea231fb5c2ae0a27e97c37ffec1090f2229154c4176a77a204639ccc67e2f665d81f79670a472bdeec5b9bce894f94ac0296f60b07746d34fe503f237eaab44ef56376abee28eda5fb1182a23476dd3e7daa4db6cf3413df27be24c8c9f541a6acd7668026cab213912596be3268b53082476efdae1bf70252b2fcc02a40d3a59fb66b0b29463f8f7c218feb7c057b14c51bc358139d9f025149fa23079ea6608ad99ce369ada8dfda47f0109faa7b143c0238f301e204f9001e9b8e39fe16681ba80066f27f7955a01a3d6747fb4b70a3f7cddfb35cd883b33963f60d89feb845eb43904426ef87c25bf069b7f70658342cb61e65f7fc0a313843367608818d8aa35ee7fd060b4ccf87d88e464475eb00ab35e266ab24698ccfba4dfbc0f2224e70d6a8a449c1ed85b97e0499e4500c9e9fb7869a5b19ed4aa311aa59a91ccba27fa8e112f661eed796b472369dd1ac482075c014a862140eb0adc4408006daa2da7e5aa254d059f215affc97fc08a44fe39ade0a97a39cedc6ea2baa4ae7fbf6344def75a363b911a40be7863621eae4f5cbfc56c70a383e995495e5a6d87b4e2291af482f6bbc32d835e2b6d5c156dfdcc229bc8a4050733e8759d8fd04a8fdc90fa63df2e62db817ac1ba969c1d7a6a276aedfc764cfaef7ce3aabc9926742c5c1ffbe5ed3b8b80eb162906a369aead95ca085f85e5e230f335965da77d70099c13cd06429888a534b5de9ff736bddde3a490b325cbf153739fcc122824fb0f29a4b280056c9c1487cb441152efd6129d98b140bb16fb05a7f9ea9328746",
+    "domain": ".buzzoola.com",
+    "path": "/",
+    "expires": 1774741411.830276,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tmr_detect",
+    "value": "0%7C1774698212651",
+    "domain": "www.avito.ru",
+    "path": "/",
+    "expires": 1774784612,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "adsrv_id",
+    "value": "9hdjt181j5d3653n2almm1kedo",
+    "domain": "bs.serving-sys.ru",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "adsrv_u2",
+    "value": "494a96c6-1b79-18e8-6112-027dd158d137",
+    "domain": "bs.serving-sys.ru",
+    "path": "/",
+    "expires": 1809258213.06728,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "adsrv_s_",
+    "value": "84941b7918e861582b0",
+    "domain": "bs.serving-sys.ru",
+    "path": "/",
+    "expires": 1774784613.067311,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dspUid",
+    "value": "dsp_uid_64ea6a57-8c8e-4a9c-afb2-abe2770b7137",
+    "domain": "events.myweb3id.io",
+    "path": "/",
+    "expires": 1806234213.348411,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "smi_cm_chain",
+    "value": "eyJzb3VyY2VfcGxhdGZvcm1faWQiOiI3MjA1NTZiNmQzZjU0YmJiOWJlYmU5MzM4NjI2MDU4NSIsImV4cGVjdGVkX3BsYXRmb3JtX2lkIjoiNjQwNzkiLCJpbm5lcl9pZCI6Im9aMDBiVnVGViIsInJlbWFpbmluZ19wbGF0Zm9ybV9pZHMiOlsiNjQwNzkiLCI2Mzc2OSJdLCJuZXh0X3Bvc2l0aW9uIjoxLCJyZWRpcmVjdF9jb3VudCI6MSwiZXhwaXJlc19hdF91bml4IjoxNzc0Njk4NTEzfQ.142501308d0d720266e7b55d2ebf33765996a6b5f84982bdc73762b5ebd61e96",
+    "domain": ".pxltag.com",
+    "path": "/",
+    "expires": 1774698513.439011,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid",
+    "value": "aa6cae3b-6ad7-49a3-a4dc-6bd9a783e341",
+    "domain": ".360yield.com",
+    "path": "/",
+    "expires": 1782474213.394286,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid_lu",
+    "value": "1774698213",
+    "domain": ".360yield.com",
+    "path": "/",
+    "expires": 1782474213.394364,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yandexssp_sync",
+    "value": "L6Qc",
+    "domain": ".adhigh.net",
+    "path": "/",
+    "expires": 1806234213.528534,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "jcsuuid",
+    "value": "S6rPpUHpKVuAGs3DamAo",
+    "domain": ".uuidksinc.net",
+    "path": "/",
+    "expires": 1806234213.758185,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "scm",
+    "value": "69.637.414.638",
+    "domain": ".linkssp.ru",
+    "path": "/",
+    "expires": 1777290213.833348,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "afp_cookie",
+    "value": "gAAAAABpx77mIFfBpjxGhEsKGWDCo5Zj-U5K0aBsew2ZHJJU2breHdY4qyo5IAKaX_3pTxVyJOYfXpw6L7aJ3sstk7dvKjpdbTXd4stcbepKm-N3KXTGLCwk06vf10IIYr0NtJHvTjZOA6MfBrrJUET3-h4VcrtY_QXtb82qfvoHmhNp0cBuSd_SlXGfA6YPyhZ7nw0pHQ5tvcva9knDSg2C8UEJ4Cj9Gg==$",
+    "domain": "ssp.al-adtech.com",
+    "path": "/",
+    "expires": 1777376613.920796,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bh",
+    "value": "EigiQ2hyb21pdW0iO3Y9IjE0MyIsICJOb3QgQShCcmFuZCI7dj0iMjQiGgN4ODYiDDE0My4wLjc0OTkuNCoCPzA6ByJtYWNPUyJCBzEwXzE1XzdKAjY0UjYiQ2hyb21pdW0iO3Y9IjE0My4wLjc0OTkuNCIsIk5vdCBBKEJyYW5kIjt2PSIyNC4wLjAuMCJg5v2ezgZqIdzK0bYBu/GfqwT61obMCNLR7esD/Lmv/wff/ZPhBPOBAg==",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1809258214.079276,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__tt1",
+    "value": "X2BeQQpSZ4f9n5RT5a1",
+    "domain": "tt.ttarget.ru",
+    "path": "/",
+    "expires": 1809258214.225905,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yaya",
+    "value": "1",
+    "domain": "x01.aidata.io",
+    "path": "/",
+    "expires": 1775303014.257421,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pid",
+    "value": "NzYwNmFmNGRkNzcwNWEyMw",
+    "domain": ".gonet-ads.com",
+    "path": "/",
+    "expires": 1806234214.269076,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ut",
+    "value": "ace-5gALkPDlX88K6-4F9bhdCDjja3HT3afLDw==",
+    "domain": ".betweendigital.com",
+    "path": "/",
+    "expires": 1806234214.340228,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "Rp",
+    "value": "4311ab9702e23a333637111b4fc169c7bee664e1420aeed7",
+    "domain": ".rmp.rakuten.com",
+    "path": "/",
+    "expires": 1777290214.524168,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "demdex",
+    "value": "78399517061681811580431069805372551983",
+    "domain": ".demdex.net",
+    "path": "/",
+    "expires": 1790250214.653283,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "OAU",
+    "value": "OPU424b71d62fcd44f9a7824ec3f7731e7a",
+    "domain": ".rtbwave.com",
+    "path": "/",
+    "expires": 1806234214.628922,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dpm",
+    "value": "78399517061681811580431069805372551983",
+    "domain": ".dpm.demdex.net",
+    "path": "/",
+    "expires": 1790250214.653422,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_adcc",
+    "value": "2.qsBxJYWlL2y7Hji4qhCr4zFOn872lhEU/f7G5ernVJEtmk0YhggMlyIdsUZpuvMCXjtoBP92VBJtyyUvjhwKNwlgosZwD94ZTmMqzZ4MPvdatXnYO2Ltf6r8oh//ni3iirJhPpAIdosWthr68WIG4SAFGkKD",
+    "domain": ".avito.ru",
+    "path": "/",
+    "expires": 1774784615.048538,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "csprefid",
+    "value": "9ac78448-7a51-4271-b041-9e6e134d2861",
+    "domain": ".www.avito.ru",
+    "path": "/",
+    "expires": 1774700015,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  }
+]
